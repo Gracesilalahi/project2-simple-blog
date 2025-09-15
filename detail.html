@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grace Blog - Detail Artikel</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(
+          135deg,
+          #fde2e4,
+          #fad2e1,
+          #e2ece9,
+          #dfe7fd,
+          #e7c6ff
+        );
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* Navbar */
+      .navbar {
+        backdrop-filter: blur(12px);
+        background: rgba(255, 182, 193, 0.8);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .navbar-brand {
+        font-weight: 700;
+        font-size: 1.4rem;
+        color: white !important;
+      }
+
+      .nav-link {
+        color: white !important;
+        margin-left: 15px;
+        font-weight: 500;
+      }
+
+      /* Header */
+      .hero {
+        background: linear-gradient(90deg, #f48fb1, #ba68c8, #64b5f6);
+        color: white;
+        padding: 80px 20px;
+        border-bottom-left-radius: 50px;
+        border-bottom-right-radius: 50px;
+        text-align: center;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .hero h1 {
+        font-weight: 700;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+      }
+
+      /* Article */
+      .article-content {
+        background: white;
+        border-radius: 25px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        padding: 40px;
+        margin-top: -40px;
+      }
+
+      .article-content h2 {
+        color: #8e24aa;
+        font-weight: 700;
+      }
+
+      .article-content p {
+        line-height: 1.8;
+        color: #444;
+      }
+
+      .btn-gradient {
+        background: linear-gradient(45deg, #f48fb1, #ba68c8, #64b5f6);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        padding: 10px 25px;
+        transition: 0.3s;
+      }
+
+      .btn-gradient:hover {
+        box-shadow: 0 0 20px rgba(186, 104, 200, 0.7);
+        transform: scale(1.05);
+      }
+
+      /* Footer */
+      footer {
+        background: linear-gradient(135deg, #f48fb1, #ba68c8, #64b5f6);
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 60px;
+        border-top-left-radius: 50px;
+        border-top-right-radius: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Grace Blog</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Loading...</h1>
+      <p>Mohon tunggu sebentar...</p>
+    </section>
+
+    <!-- Artikel -->
+    <div class="container">
+      <div class="article-content">
+        <p>Sedang memuat artikel...</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>© 2025 Grace Sania Blog | Dibuat dengan Bootstrap 5.3</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // Data artikel
+      const articles = {
+        1: {
+          title: "Belajar Pemrograman dengan Java",
+          subtitle:
+            "Membangun dasar yang kokoh untuk masa depan coding kamu 🚀",
+          content: `
+            <h2>Pengenalan Java</h2>
+            <p>Java adalah salah satu bahasa pemrograman paling populer di dunia. Banyak perusahaan besar menggunakan Java untuk aplikasi web, enterprise, dan mobile.</p>
+            <h2>Kenapa Harus Belajar Java?</h2>
+            <p>Java punya komunitas besar, framework populer seperti Spring & Android SDK. Dengan menguasai Java, peluang karirmu semakin terbuka lebar.</p>
+            <h2>Contoh Kode Sederhana</h2>
+            <pre class="bg-light p-3 rounded"><code class="text-dark">
+public class HelloWorld {
+  public static void main(String[] args) {
+    System.out.println("Hello, World!");
+  }
+}
+            </code></pre>
+          `,
+        },
+        2: {
+          title: "Tips Menjadi Web Developer",
+          subtitle:
+            "Kiat sukses membangun karir sebagai pengembang web profesional 🌐",
+          content: `
+            <h2>Bangun Dasar yang Kuat</h2>
+            <p>Kuasai HTML, CSS, dan JavaScript sebelum masuk framework.</p>
+            <h2>Terus Belajar Framework</h2>
+            <p>Pelajari React, Vue, atau Angular agar lebih kompetitif.</p>
+            <h2>Networking</h2>
+            <p>Bergabung dengan komunitas developer akan sangat membantu perjalanan karir.</p>
+          `,
+        },
+        3: {
+          title: "UI/UX Modern 2025",
+          subtitle:
+            "Tren desain digital terkini yang membuat produk lebih engaging 🎨",
+          content: `
+            <h2>Minimalis + Interaktif</h2>
+            <p>Desain 2025 mengutamakan simplicity tapi dengan animasi smooth.</p>
+            <h2>Dark Mode Everywhere</h2>
+            <p>Dark mode tetap populer, tapi dengan aksen warna neon pastel.</p>
+            <h2>AI-Driven Design</h2>
+            <p>Banyak tools AI dipakai untuk membantu desainer membuat prototype cepat.</p>
+          `,
+        },
+      };
+
+      // Ambil id dari URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const id = urlParams.get("id") || 1;
+      const article = articles[id];
+
+      // Isi konten
+      document.querySelector(".hero h1").textContent = article.title;
+      document.querySelector(".hero p").textContent = article.subtitle;
+      document.querySelector(".article-content").innerHTML =
+        article.content +
+        `<a href="index.html" class="btn btn-gradient mt-4">⬅ Kembali ke Beranda</a>`;
+    </script>
+  </body>
+</html>
